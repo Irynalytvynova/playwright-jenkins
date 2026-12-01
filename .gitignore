@@ -1,8 +1,12 @@
 
 # Playwright
 node_modules/
+.env
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+results.xml
+console-*.log
+page-*.yml

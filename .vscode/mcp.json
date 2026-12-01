@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"my-mcp-server-cb0102c9": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"@playwright/mcp@latest"
+			]
+		}
+	},
+	"inputs": []
+}
